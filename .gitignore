@@ -35,3 +35,12 @@ notes/
 .agents/
 skills-lock.json
 AGENTS.md
+
+# Local secrets and credentials (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
